@@ -12,4 +12,4 @@ Going Steady Health Parent is not yet available for download or installation. Pl
 
 Going Steady Health Parent is for children ages 2-12 and is parent-owned. Enter the child's real age. Do not enter a false age to get around these limits.
 
-Created by Hadeed Muhammud. (c) 2026 GoingSteadyApps. All rights reserved.
+Created by the product owner. (c) 2026 GoingSteadyApps. All rights reserved.
